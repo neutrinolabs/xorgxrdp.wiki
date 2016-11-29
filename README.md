@@ -1,4 +1,4 @@
-(This is a draft of xorgxrdp's bran-new README)
+(This is a draft of xorgxrdp's brand-new README)
 
 # xorgxrdp 
 
@@ -8,18 +8,9 @@
 ## Compiling 
 ### Pre-requisites
 
-Make sure basic build tools like
- * autoconf
- * automake
- * gcc
- * libtool
- * make
- * pkgconfig
+To compile from the packaged sources, you would need basic build tools - a compiler (**gcc** or **clang**) and the **make** program. Additionally, you would need **nasm** (Netwide Assembler) and the headers for X Window system (look for **xserver-xorg-dev**, **xorg-x11-server-sdk** or **xorg-x11-server-devel** in your distro).
 
-are installed. In addition to these build tools, 
-
- * xserver-xorg-dev
- * nasm
+To compile from the checked out directory, you would additionally need **autoconf**, **automake**, **libtool** and **pkgconfig**.
 
 ## Contributing
 
