@@ -30,7 +30,7 @@ git clone https://github.com/neutrinolabs/xorgxrdp.git
 cd xorgxrdp
 git clone --depth 1 --branch=devel https://github.com/neutrinolabs/xrdp.git xrdp
 sed -e 's|@VERSION@|0.9.0|g' -e "s|@abs_top_srcdir@|`pwd`/xrdp|g" xrdp/pkgconfig/xrdp-uninstalled.pc.in > xrdp/pkgconfig/xrdp-uninstalled.pc
-./bootstrap && ./configure && make
+./bootstrap && env PKG_CONFIG_PATH=xrdp/pkgconfig ./configure && make
 ```
 
 ## Usage
