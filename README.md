@@ -19,12 +19,14 @@ To compile from the checked out directory, you would additionally need **autocon
 
 xorgxrdp requires xrdp header files. There are different procedures to build xorgxrdp whether you have installed xrdp headers or not.
 
+If you have already installed xrdp, 
 ```
 git clone https://github.com/neutrinolabs/xorgxrdp.git
 cd xorgxrdp
 ./bootstrap && ./configure && make
 ```
 
+If you haven't installed xrdp and don't want to install xrdp,
 ```
 git clone https://github.com/neutrinolabs/xorgxrdp.git
 cd xorgxrdp
