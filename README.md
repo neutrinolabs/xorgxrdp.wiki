@@ -5,8 +5,6 @@
 
 *Current Version:* 0.2.0
 
-# xorgxrdp
-
 ## Overview
 
 **xorgxrdp** is a collection of modules to be used with a pre-existing X.Org
