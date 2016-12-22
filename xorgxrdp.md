@@ -1,7 +1,5 @@
 [![Build Status](https://travis-ci.org/neutrinolabs/xorgxrdp.svg?branch=devel)](https://travis-ci.org/neutrinolabs/xorgxrdp)
 
-*Current Version:* 0.2.0
-
 ## Overview
 
 **xorgxrdp** is a collection of modules to be used with a pre-existing X.Org
@@ -23,7 +21,7 @@ session even if they use different color depths.
 
 ## Compiling
 
-### Pre-requisites
+### Prerequisites
 
 To compile xorgxrdp from the packaged sources, you need basic build tools - a
 compiler (**gcc** or **clang**) and the **make** program. Additionally, you would
