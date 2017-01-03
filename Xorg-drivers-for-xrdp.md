@@ -1,7 +1,7 @@
-At first, xrdp used Xvnc only for the X11 backend.  Later X11rdp was used as the X11 backend as another option to Xvnc.  X11rdp has definitely proved itself as a superior replacement for Xvnc.  Xvnc is limited to the VNC drawing primitives.  X11rdp was built for RDP.
+At first, xrdp used Xvnc only for the X11 backend. Later X11rdp was used as the X11 backend as another option to Xvnc.  X11rdp has definitely proved itself as a superior replacement for Xvnc. Xvnc is limited to the VNC drawing primitives. X11rdp was built for RDP.
 
-One big issue with X11rdp was that it's a complete new build of Xorg.  The version is probably different than the local installed Xorg.  This doubles the security vulnerabilities.
+One big issue with X11rdp was that it's a complete new build of Xorg. The version is probably different than the local installed Xorg. This doubles the security vulnerabilities. It's unlikely that Linux distributions would carry X11rdp.
 
-Xorgxrdp is a set of driver for Xorg and installs along with your local Xorg drivers.  A separate xorg.conf is used to start Xorg to tell it to use the xrdp drivers.
+xorgxrdp is a set of modules for Xorg, which are installed along with your local Xorg drivers. A separate `xorg.conf` file is used to start Xorg to tell it to use the xorgxrdp modules.
 
-Xorgxrdp also compiles must faster as it only need to build the drivers.
+xorgxrdp also compiles must faster that X11rdp as it is only needed to build the modules, not the whole X Window System.
