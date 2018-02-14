@@ -1,6 +1,6 @@
 This page should help us when doing a new release.
 
-1. Bump version number in `configure.ac`, `README.md`, in devel branch. Make sure the old version is not left in any other file.
+1. Bump version number in `configure.ac`, `module/rdp.h`, `README.md`, in devel branch. Make sure the old version is not left in any other file.
 1. Update `NEWS.md` with the latest changes.
 1. Review and update `README.md` as needed.
 1. If its a major release (0.2, 0.3, ...) checkout devel branch into a new major version branch (for example, v0.3), if its just a minor version release (for example, 0.2.4), merge devel branch into the the major version branch which is already exists.
