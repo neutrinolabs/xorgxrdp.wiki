@@ -3,11 +3,11 @@
 ## General announcements
 This software release is intended for use with xrdp vx.y.z
 
-Source releases of this software will also work with versions of xrdp v0.9.x >= v0.9.17, but will need to be specifically compiled against that release.
+Source releases of this software will also work with versions of xrdp v0.9.x >= v0.9.17, but will need to be specifically compiled against these releases.
 
 
 ## New features
-- Intel hardware is supported for VDPAU (#216)
+- Intel hardware is supported for VDPAU (#215 #216) - thanks to @akarl10
 
 ## Bug fixes
 
