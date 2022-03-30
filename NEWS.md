@@ -7,13 +7,14 @@ Source releases of this software will also work with versions of xrdp v0.9.x >= 
 
 
 ## New features
-- Intel hardware is supported for VDPAU (#215 #216) - thanks to @akarl10
+- Intel hardware is supported for VDPAU (#215 #216 #218) - thanks to @akarl10
 
 ## Bug fixes
 
 ## Internal changes
-- A fix was made to the GitHub CI workflow (#213)
-- A fix was made to better support xrdp #1895 (#212)
+- A fix was made to the GitHub CI workflow to update the package cache (#213)
+- A fix was made to better support xrdp PR #1895 (#212)
+- The CI build now checks Glamor compilation works (#219)
 
 ## Changes for packagers or developers
 
