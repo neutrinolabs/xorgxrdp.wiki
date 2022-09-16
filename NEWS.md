@@ -9,6 +9,7 @@ Source releases of this software will also work with versions of xrdp v0.9.x >= 
 ## New features
 - Intel hardware is supported for VDPAU (#215 #216 #218) - thanks to @akarl10
 - Use damage to track any lost screen changes (#186)
+- Touchpad inertial scrolling is now supported (#234)
 
 ## Bug fixes
 
