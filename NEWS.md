@@ -21,6 +21,7 @@ Source releases of this software will also work with versions of xrdp v0.9.x >= 
 - The CI build now checks Glamor compilation works (#219)
 - Updated github actions for CI to address warnings (#240)
 - Disabled some auto-add hardware features (#241)
+- and RandR output is now created before the client connects (#254)
 
 - sh improvements(#228)
 - Use xorg version to see if glamor_egl_get_driver_name() exists (#239)
