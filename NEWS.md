@@ -27,6 +27,7 @@ Source releases of this software will also work with versions of xrdp v0.9.x >= 
 - Use xorg version to see if glamor_egl_get_driver_name() exists (#239)
 
 ## Changes for packagers or developers
+- Build now works on OpenIndiana (#267)
 
 ## Known issues
 
