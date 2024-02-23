@@ -17,6 +17,7 @@ None
 
 ## Bug fixes
 * Fix some monitor hotplug issues (#287)
+- RandR outputs and CRT controllers are not now deleted on a resize, allowing `xev` to be used to monitor RandR events (#284)
 
 ## Internal changes
 None
