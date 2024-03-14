@@ -19,7 +19,7 @@ None
 None
 
 ## Changes for packagers or developers
-None
+- Changes have been made to make it easier to support `--enable-glamor` (#295)
 
 ## Known issues
 None
