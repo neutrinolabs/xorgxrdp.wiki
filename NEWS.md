@@ -16,7 +16,7 @@ None
 - GFX Keyframes are now generated correctly on a multi-monitor resize (#288)
 
 ## Internal changes
-None
+- Migrate GitHub actions to Node 20 (#296)
 
 ## Changes for packagers or developers
 - Changes have been made to make it easier to support `--enable-glamor` (#295)
