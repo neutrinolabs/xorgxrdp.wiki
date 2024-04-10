@@ -11,7 +11,7 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 None
 
 ## New features
-- Switch to wyhash from CRC for capture tile diff and introduce lazy color conversion (#301)
+- Switch to wyhash from CRC for capture tile diff and introduce lazy color conversion (#167 #301)
 
 ## Bug fixes
 None
