@@ -8,7 +8,8 @@ https://github.com/neutrinolabs/xorgxrdp/wiki/NEWS-v0.10#branch-v010
 None
 
 ## New features
-None
+- Switch to wyhash from CRC for capture tile diff and introduce lazy color conversion (#167 #301 #304)
+    - Thanks to @trishume!
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
