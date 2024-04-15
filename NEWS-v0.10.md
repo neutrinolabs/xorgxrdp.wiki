@@ -12,6 +12,7 @@ None
 
 ## New features
 - Switch to wyhash from CRC for capture tile diff and introduce lazy color conversion (#167 #301)
+    - Thanks to @trishume!
 
 ## Bug fixes
 None
@@ -23,7 +24,7 @@ None
 None
 
 ## Changes for packagers or developers
-* If moving from v0.9.x, read the '[Significant changes for packagers or developers section](#significant-changes-for-packagers-or-developers)' for the v0.10 branch below.
+- If moving from v0.9.x, read the '[Significant changes for packagers or developers section](#significant-changes-for-packagers-or-developers)' for the v0.10 branch below.
 
 -----------------------
 
