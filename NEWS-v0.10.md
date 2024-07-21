@@ -14,8 +14,8 @@ None
 None
 
 ## Bug fixes
-- Separate out key frame request from MAX_INT frame ACK. This prevents some cases of screen corruption on multi-monitor setups. Backport of #288.
-- Fixes complex dirty region causing overflow of xrdp comms buffer (#318). Backport of #319.
+- Separate out key frame request from MAX_INT frame ACK. This prevents some cases of screen corruption on multi-monitor setups (backport of #288)
+- Fixes complex dirty region causing overflow of xrdp comms buffer (#318, backport of #319)
 
 ## Internal changes
 None
