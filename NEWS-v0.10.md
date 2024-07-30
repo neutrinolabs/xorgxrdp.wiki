@@ -11,7 +11,8 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 None
 
 ## New features
-None
+- Check list of support devices in glamor (backport of #322)
+- Support NULL cursors and large mono cursors (#320, backport of #323)
 
 ## Bug fixes
 - Separate out key frame request from MAX_INT frame ACK. This prevents some cases of screen corruption on multi-monitor setups (backport of #288)
