@@ -10,11 +10,13 @@ None
 ## New features
 - Switch to wyhash from CRC for capture tile diff and introduce lazy color conversion (#167 #301 #304)
     - Thanks to @trishume!
+- The X11 keycode mapping used is now implemented entirely within xrdp, allowing this module to use either 'base' or 'evdev' mappings with equal ease (#316)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
 - RandR outputs and CRT controllers are not now deleted on a resize, allowing `xev` to be used to monitor RandR events (#284)
 - GFX Keyframes are now generated correctly on a multi-monitor resize (#288)
+- Bugs relating to the non-availabilty of evdev keycode mappings are fixed (#211)
 
 ## Internal changes
 - Migrate GitHub actions to Node 20 (#296)
