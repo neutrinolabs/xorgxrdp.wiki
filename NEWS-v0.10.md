@@ -11,7 +11,7 @@ None
 None
 
 ## Bug fixes
-None
+- Fix dependency when building without glamor (#330)
 
 ## Internal changes
 None
