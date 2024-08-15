@@ -11,6 +11,7 @@ None
 - Switch to wyhash from CRC for capture tile diff and introduce lazy color conversion (#167 #301 #304)
     - Thanks to @trishume!
 - The X11 keycode mapping used is now implemented entirely within xrdp, allowing this module to use either 'base' or 'evdev' mappings with equal ease (#316)
+- RandR is now aware of physical monitor sizes if these have been passed to the client (#334)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
