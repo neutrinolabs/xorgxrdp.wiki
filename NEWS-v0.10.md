@@ -12,6 +12,7 @@ None
 
 ## Bug fixes
 - Fix dependency when building without glamor (#330)
+- RandR is now aware of physical monitor sizes if these have been passed to the client (#337)
 
 ## Internal changes
 None
