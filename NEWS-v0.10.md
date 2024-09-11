@@ -13,6 +13,7 @@ None
 ## Bug fixes
 - Fix dependency when building without glamor (#330)
 - RandR is now aware of physical monitor sizes if these have been passed to the client (#337)
+- Glamor whitelist now supports `amdgpu` (#329) and `msm` (#346) drivers. Some users of this hardware had reported a regression following the introduction of #322 in v0.10.2
 
 ## Internal changes
 None
