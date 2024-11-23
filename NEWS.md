@@ -12,6 +12,7 @@ None
     - Thanks to @trishume!
 - The X11 keycode mapping used is now implemented entirely within xrdp, allowing this module to use either 'base' or 'evdev' mappings with equal ease (#316)
 - RandR is now aware of physical monitor sizes if these have been passed to the client (#334)
+- The module version is now sent to xrdp to make it easier to report compile-time mismatches to the user (#332)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
