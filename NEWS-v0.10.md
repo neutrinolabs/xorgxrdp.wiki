@@ -2,13 +2,16 @@
 
 ## General announcements
 
+[Power Up Privacy](https://powerupprivacy.com/) and @CyberTrust sponsored H.264 encoding (mentioned later).  We greatly appreciate the sponsorship. 
+
 Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
 
 ## Security fixes
 None
 
 ## New features
-None
+- H.264 capture is now supported, see xrdp v0.10.2 release note for details (#355)
+- Frame capture interval (frame rate) can now be configured separately via xrdp for H.264 and RFX (#347 #353)
 
 ## Bug fixes
 - Fix dependency when building without glamor (#330)
@@ -22,6 +25,8 @@ None
 None
 
 ## Changes for packagers or developers
+
+- This version is intended to be used together with xrdp v0.10.2 or later. Please build against xrdp v0.10.2 and provide both xrdp v0.10.2 and xorgxrdp v0.10.3 at the same time.
 
 -----------------------
 
