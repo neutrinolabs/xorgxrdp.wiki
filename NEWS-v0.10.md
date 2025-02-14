@@ -19,7 +19,7 @@ None
 - Glamor whitelist now supports `amdgpu` (#329) and `msm` (#346) drivers. Some users of this hardware had reported a regression following the introduction of #322 in v0.10.2
 
 ## Internal changes
-None
+* The dixGetDisplayName() function is used to access the display name where available (#367)
 
 ## Known issues
 None
