@@ -26,6 +26,7 @@ None
 - The Xorg CI testing now works with a variety of locations for Xorg (#308).
 -  Constify a raw 40ms timer (#339)
 - A whitelist is now used for glamor to avoid buggy drivers (#322, #328, #344)
+- The dixGetDisplayName() function is used to access the display name where available (#364)
 
 ## Changes for packagers or developers
 - Changes have been made to make it easier to support `--enable-glamor` (#295)
