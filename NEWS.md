@@ -24,6 +24,8 @@ None
 ## Internal changes
 - Migrate GitHub actions to Node 20 (#296)
 - The Xorg CI testing now works with a variety of locations for Xorg (#308).
+- FreeBSD CI testing is now performed (#373)
+- autoconf version is changed from 2.65 to 2.69 (#376)
 -  Constify a raw 40ms timer (#339)
 - A whitelist is now used for glamor to avoid buggy drivers (#322, #328, #344)
 - The dixGetDisplayName() function is used to access the display name where available (#364)
