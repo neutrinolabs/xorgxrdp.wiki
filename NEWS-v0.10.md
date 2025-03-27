@@ -1,4 +1,4 @@
-# Release notes for xorgxrdp v0.10.4 (2025/??/??)
+# Release notes for xorgxrdp v0.10.4 (2025/03/29)
 
 ## General announcements
 
