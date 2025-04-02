@@ -1,3 +1,32 @@
+# Release notes for xorgxrdp v0.10.5 (2025/??/??) [Next release]
+
+## General announcements
+
+[Power Up Privacy](https://powerupprivacy.com/) and [Cybertrust Japan](https://www.cybertrust.co.jp/english/) sponsored H.264 encoding.  We greatly appreciate the sponsorship. 
+
+Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
+
+## Security fixes
+None
+
+## New features
+None
+
+## Bug fixes
+None
+
+## Internal changes
+None
+
+## Known issues
+None
+
+## Changes for packagers or developers
+
+- This version is intended to be used together with xrdp v0.10.4 or later. Please build against xrdp v0.10.4 and provide both xrdp v0.10.4 and xorgxrdp v0.10.5 at the same time.
+
+-----------------------
+
 # Release notes for xorgxrdp v0.10.4 (2025/03/30)
 
 ## General announcements
