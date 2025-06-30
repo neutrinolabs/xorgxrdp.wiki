@@ -29,6 +29,7 @@ None
 -  Constify a raw 40ms timer (#339)
 - A whitelist is now used for glamor to avoid buggy drivers (#322, #328, #344)
 - The dixGetDisplayName() function is used to access the display name where available (#364)
+- The `struct xrdp_client_info` shared with xrdp has been replaced with `struct xup_client_info` (#385)
 
 ## Changes for packagers or developers
 - Changes have been made to make it easier to support `--enable-glamor` (#295)
