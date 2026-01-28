@@ -109,7 +109,7 @@ None
 - Fixes complex dirty region causing overflow of xrdp comms buffer (#318, backport of #319)
 
 ## Internal changes
-None
+- CI: Update FreeBSD xrdp dependency (#398)
 
 ## Known issues
 None
