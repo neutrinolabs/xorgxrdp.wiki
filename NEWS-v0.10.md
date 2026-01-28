@@ -1,8 +1,6 @@
-# Release notes for xorgxrdp v0.10.5 (2025/??/??) [Next release]
+# Release notes for xorgxrdp v0.10.5 (2026/01/28)
 
 ## General announcements
-
-[Power Up Privacy](https://powerupprivacy.com/) and [Cybertrust Japan](https://www.cybertrust.co.jp/english/) sponsored H.264 encoding.  We greatly appreciate the sponsorship. 
 
 Please consider sponsoring or making a donation to the project if you like xrdp. We accept financial contributions via [Open Collective](https://opencollective.com/xrdp-project). Direct donations to each developer via GitHub Sponsors are also welcomed.
 
@@ -13,7 +11,7 @@ None
 None
 
 ## Bug fixes
-None
+- Fix bug in Chrome pointer detection (#394 #396)
 
 ## Internal changes
 None
