@@ -14,7 +14,7 @@ None
 - Fix bug in Chrome pointer detection (#394 #396)
 
 ## Internal changes
-None
+- CI: Update FreeBSD xrdp dependency (#398)
 
 ## Known issues
 None
@@ -109,7 +109,7 @@ None
 - Fixes complex dirty region causing overflow of xrdp comms buffer (#318, backport of #319)
 
 ## Internal changes
-- CI: Update FreeBSD xrdp dependency (#398)
+None
 
 ## Known issues
 None
