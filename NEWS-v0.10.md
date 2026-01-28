@@ -21,7 +21,7 @@ None
 
 ## Changes for packagers or developers
 
-- This version is intended to be used together with xrdp v0.10.4 or later. Please build against xrdp v0.10.4 and provide both xrdp v0.10.4 and xorgxrdp v0.10.5 at the same time.
+- This version is intended to be used together with xrdp v0.10.5 or later. Please build against xrdp v0.10.5 and provide both xrdp v0.10.5 and xorgxrdp v0.10.5 at the same time.
 
 -----------------------
 
