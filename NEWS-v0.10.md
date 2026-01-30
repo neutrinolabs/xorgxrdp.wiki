@@ -8,7 +8,8 @@ Please consider sponsoring or making a donation to the project if you like xrdp.
 None
 
 ## New features
-None
+- Add Xlibre support (#403)
+- Add DragonFlyBSD support (#403)
 
 ## Bug fixes
 None
