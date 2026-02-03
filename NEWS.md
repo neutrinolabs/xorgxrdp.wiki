@@ -14,6 +14,7 @@ None
 - RandR is now aware of physical monitor sizes if these have been passed to the client (#334)
 - The module version is now sent to xrdp to make it easier to report compile-time mismatches to the user (#332)
 - Add support for 2.2.9.1.1.4.2 Pointer Position Update (#405)
+- Add support for DRI3 version 1.3 (#345 #395)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
