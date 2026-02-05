@@ -12,7 +12,8 @@ None
 - Add DragonFlyBSD support (#403)
 
 ## Bug fixes
-None
+- mouse move from code using XTEST extension does not work (#249).
+- i-beam cursor switches to black square when typing (#342)
 
 ## Internal changes
 None
