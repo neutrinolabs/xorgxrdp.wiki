@@ -15,6 +15,7 @@ None
 - The module version is now sent to xrdp to make it easier to report compile-time mismatches to the user (#332)
 - Add support for 2.2.9.1.1.4.2 Pointer Position Update (#405)
 - Add support for DRI3 version 1.3 (#345 #395)
+- Socket names can now be specified by xup via environment variable (#408)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
