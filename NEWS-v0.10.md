@@ -18,6 +18,7 @@ None
 
 ## Internal changes
 - Logging now uses a LOG() macro similar to xrdp (#414)
+- Code quality improvements (#416 #418)
 
 ## Known issues
 None
