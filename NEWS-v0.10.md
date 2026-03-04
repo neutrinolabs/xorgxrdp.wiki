@@ -10,13 +10,14 @@ None
 ## New features
 - Add Xlibre support (#403)
 - Add DragonFlyBSD support (#403)
+- Logging levels can now be controlled externally (#414)
 
 ## Bug fixes
 - mouse move from code using XTEST extension does not work (#249).
 - i-beam cursor switches to black square when typing (#342)
 
 ## Internal changes
-None
+- Logging now uses a LOG() macro similar to xrdp (#414)
 
 ## Known issues
 None
