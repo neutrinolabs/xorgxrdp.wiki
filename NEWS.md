@@ -24,6 +24,7 @@ None
 - GFX Keyframes are now generated correctly on a multi-monitor resize (#288)
 - Bugs relating to the non-availabilty of evdev keycode mappings are fixed (#211)
 - Fix dependency when building without glamor (#331)
+- Keyboard sync has been optimized (#259 #419)
 
 ## Internal changes
 - Migrate GitHub actions to Node 20 (#296)
