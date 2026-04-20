@@ -17,6 +17,7 @@ None
 - Add support for DRI3 version 1.3 (#345 #395)
 - Socket names can now be specified by xup via environment variable (#408)
 - Logging levels can now be controlled when the X server is started (#411 412)
+- The DisconnectedTimeLimit feature now works properly (#144)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
