@@ -11,6 +11,7 @@ None
 - Add Xlibre support (#403)
 - Add DragonFlyBSD support (#403)
 - Logging levels can now be controlled externally (#414)
+- xe driver is now added to the DRMAllowList (#434)
 
 ## Bug fixes
 - mouse move from code using XTEST extension does not work (#249).
