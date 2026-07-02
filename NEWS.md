@@ -18,6 +18,7 @@ None
 - Socket names can now be specified by xup via environment variable (#408)
 - Logging levels can now be controlled when the X server is started (#411 412)
 - The DisconnectedTimeLimit feature now works properly (#144)
+- xe driver is now added to the DRMAllowList (#433)
 
 ## Bug fixes
 - Monitor hotplug fixes (#285)
