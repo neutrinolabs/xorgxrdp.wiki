@@ -27,6 +27,7 @@ None
 - Bugs relating to the non-availabilty of evdev keycode mappings are fixed (#211)
 - Fix dependency when building without glamor (#331)
 - Keyboard sync has been optimized (#259 #419)
+- Fix Xorg latest build on architectures other than x86_64 (#437)
 
 ## Internal changes
 - Migrate GitHub actions to Node 20 (#296)
